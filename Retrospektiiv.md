@@ -20,5 +20,7 @@ Kõik ülejäänud ülalpool toodud esimese iteratsiooni eesmärgid.
 * Tulime ajaliselt ülesandega toime
 * Saime uusi teadmisi ja oskusi
 ## Mille peale oleks võinud vähem aega kulutada:
-* Videode vaatamise peale
+* Info kogumise peale
+* Aureliast aru saamise peale
+* Kogu projekti loomise peale koos vajalike tehnoloogiatega
  
