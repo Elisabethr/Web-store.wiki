@@ -29,7 +29,6 @@ Kasutaja sisselogimine ja registreerimine
 ## 3. Iteratsioon
 
 * Soovitavate toodete nimekiri
-* Veaparandused ja täiendused - hiljem arutamiseks
 * Teenuseotsija saab end registreerida kliendiks
 * Teenusepakkuja saab end registreerida kliendiks
 * Kasutaja autentimine
@@ -37,4 +36,4 @@ Kasutaja sisselogimine ja registreerimine
 * * veasõnum vale kasutajanime korral
 * * veasõnum vale parooli korral
 * Teavitussõnumi kuvamine  "Palun logige sisse"
-
+* Tootele vajutades uue lehe kuvamine täpsema informatsiooniga
