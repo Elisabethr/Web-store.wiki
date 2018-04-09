@@ -16,25 +16,25 @@ Teenusepakkuja vaated
 
 Veebilehe esialgse UI loomine Kliendile/Teenusepakkujale
 
-* Teenuseotsija saab end registreerida kliendiks
 * Müügiks pandud esemete kuvamine esilehele
-* Müügiks pandud eseme postituse ülesehitus - nimetus, hind, selgitus
+* Müügiks pandud eseme postituse ülesehitus - nimetus,  selgitus
 * Postituse looja kasutajanimi ning postituse loomise kellaaja registreerimine
 * Postituse lisamine
-* Teenusepakkuja saab end registreerida kliendiks
 
 Kasutaja sisselogimine ja registreerimine 
 
-* Registreerimise lehekülje loomine (email, kasutajanimi, parool)
-* Kasutaja autentimine
-* * veasõnumi kuvamine välja täitmata jätmisel
-* * veasõnum vale kasutajanime korral
-* * veasõnum vale parooli korral
+* Registreerimise lehekülje loomine (email, parool)
 * Sisselogimislehekülje loomine (email, parool)
-* Teavitussõnumi kuvamine  "Palun logige sisse"
 
-
 ## 3. Iteratsioon
 
 * Soovitavate toodete nimekiri
 * Veaparandused ja täiendused - hiljem arutamiseks
+* Teenuseotsija saab end registreerida kliendiks
+* Teenusepakkuja saab end registreerida kliendiks
+* Kasutaja autentimine
+* * veasõnumi kuvamine välja täitmata jätmisel
+* * veasõnum vale kasutajanime korral
+* * veasõnum vale parooli korral
+* Teavitussõnumi kuvamine  "Palun logige sisse"
+
