@@ -18,7 +18,7 @@ Veebilehe esialgse UI loomine Kliendile/Teenusepakkujale
 
 * Müügiks pandud esemete kuvamine esilehele
 * Müügiks pandud eseme postituse ülesehitus - kategooria,  selgitus
-* Postituse lisamine
+* Uue toote lisamine
 
 Kasutaja sisselogimine ja registreerimine 
 
