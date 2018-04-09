@@ -18,7 +18,6 @@ Veebilehe esialgse UI loomine Kliendile/Teenusepakkujale
 
 * Müügiks pandud esemete kuvamine esilehele
 * Müügiks pandud eseme postituse ülesehitus - nimetus,  selgitus
-* Postituse looja kasutajanimi ning postituse loomise kellaaja registreerimine
 * Postituse lisamine
 
 Kasutaja sisselogimine ja registreerimine 
@@ -37,3 +36,4 @@ Kasutaja sisselogimine ja registreerimine
 * * veasõnum vale parooli korral
 * Teavitussõnumi kuvamine  "Palun logige sisse"
 * Tootele vajutades uue lehe kuvamine täpsema informatsiooniga
+* Postituse looja kasutajanimi ning postituse loomise kellaaja registreerimine
