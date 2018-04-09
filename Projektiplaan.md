@@ -17,7 +17,7 @@ Teenusepakkuja vaated
 Veebilehe esialgse UI loomine Kliendile/Teenusepakkujale
 
 * Müügiks pandud esemete kuvamine esilehele
-* Müügiks pandud eseme postituse ülesehitus - nimetus,  selgitus
+* Müügiks pandud eseme postituse ülesehitus - kategooria,  selgitus
 * Postituse lisamine
 
 Kasutaja sisselogimine ja registreerimine 
