@@ -24,6 +24,7 @@ Kasutaja sisselogimine ja registreerimine
 
 * Registreerimise lehekülje loomine (email, parool)
 * Sisselogimislehekülje loomine (email, parool)
+* Kasutaja saab sisse logida gmaili kaudu
 
 ## 3. Iteratsioon
 
