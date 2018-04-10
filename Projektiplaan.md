@@ -20,7 +20,7 @@ Veebilehe esialgse UI loomine Kliendile/Teenusepakkujale
 * Müügiks pandud eseme postituse ülesehitus - kategooria,  selgitus
 * Uue toote lisamine
 
-Kasutaja sisselogimine ja registreerimine 
+Kasutaja sisselogimine ja registreerimisleht
 
 * Registreerimise lehekülje loomine (email, parool)
 * Sisselogimislehekülje loomine (email, parool)
@@ -29,8 +29,7 @@ Kasutaja sisselogimine ja registreerimine
 ## 3. Iteratsioon
 
 * Soovitavate toodete nimekiri
-* Teenuseotsija saab end registreerida kliendiks
-* Teenusepakkuja saab end registreerida kliendiks
+* Kasutajaks registreerimine
 * Kasutaja autentimine
 * * veasõnumi kuvamine välja täitmata jätmisel
 * * veasõnum vale kasutajanime korral
