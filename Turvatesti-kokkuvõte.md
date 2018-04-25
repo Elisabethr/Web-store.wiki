@@ -13,3 +13,5 @@ Kuna hetkel ei salvesta kasutajate andmeid ja sisse logimise soovime teha läbi 
 DOS rünnaku võimalus sõltub valitud majutus serveritest, kui hankida serverid väljastpoolt tagab see parema kaitstuse dos rünnakute suhtes, ise veebirakenduse hostimine jättab rakenduse haavatavaks dos rünnakute suhtes.
 
 Kuna soovime ainult hoiustada müügiks olevate asjade kohta infot ja seda ka kasutajatele täies mahus kuvada, siis suurim oht on autoriseerimata asjade kustutamine ja js injection-id.
+
+Üks hetkel olemasolev ohu allikas on täpset infot tagasiandvad error lehed.
