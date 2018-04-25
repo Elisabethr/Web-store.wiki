@@ -1,6 +1,8 @@
 Testisime urle:
 http://localhost:8080/?item=2%20and%201=1
+
 http://localhost:8080/loggedin/?id=2%20and%201=1
+
 http://localhost:8080/loggedin/?id=*%20
 päringud tulemust ei andnud ja veebileht jäi muutmatuks.
 
